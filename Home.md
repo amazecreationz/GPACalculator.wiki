@@ -4,7 +4,7 @@ It calculates the Grade Point Averages of students from the grade card PDF obtai
 
 Download the Android application [here](https://play.google.com/store/apps/details?id=com.kkroo.dheeraj.nitcgpa).
 ***
-**Help**
+### Help
 
 > 1. Input your grade card PDF.
 > 2. Hit Calculate!
